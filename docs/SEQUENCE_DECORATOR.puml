@@ -1,0 +1,15 @@
+@startuml
+participant "Player" as Player
+participant "processor A" as P1
+participant "processor B" as P2
+participant "Renderer" as Renderer
+participant "Source" as Source
+
+Player -> Source: next frame
+Source --> Player: frame
+Player -> P1: process(frame)
+P1 --> Player: frame'
+Player -> P2: process(frame')
+P2 --> Player: frame''
+Player -> Renderer: render(frame'')
+@enduml

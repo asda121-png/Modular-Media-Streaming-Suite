@@ -1,0 +1,17 @@
+@startuml
+actor User
+participant "Player" as Player
+participant "Playlist" as Playlist
+participant "MediaFile" as MediaFile
+participant "Source" as Source
+participant "Renderer" as Renderer
+
+User -> Player: play(playlist)
+Player -> Playlist: frames()
+Playlist -> MediaFile: frames()
+MediaFile -> Source: frames()
+Source --> Player: MediaFrame
+Player -> Renderer: render(frame)
+Renderer --> Player: ack
+... loop for each frame
+@enduml
