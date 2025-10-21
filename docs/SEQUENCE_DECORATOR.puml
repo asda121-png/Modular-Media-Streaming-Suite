@@ -1,15 +1,27 @@
 @startuml
-participant "Player" as Player
-participant "processor A" as P1
-participant "processor B" as P2
-participant "Renderer" as Renderer
-participant "Source" as Source
+title Decorator Pattern: Frame Processing Sequence
 
-Player -> Source: next frame
-Source --> Player: frame
-Player -> P1: process(frame)
-P1 --> Player: frame'
-Player -> P2: process(frame')
-P2 --> Player: frame''
-Player -> Renderer: render(frame'')
+participant "Player" as Player
+participant "WatermarkDecorator" as WD
+participant "SubtitleDecorator" as SD
+participant "BaseMediaSource" as MS
+participant "Renderer" as Renderer
+
+loop for each frame
+    Player -> WD: getNextFrame()
+    activate WD
+    WD -> SD: getNextFrame()
+    activate SD
+    SD -> MS: getNextFrame()
+    activate MS
+    MS --> SD: rawFrame
+    deactivate MS
+    SD -> SD: applySubtitles(rawFrame)
+    SD --> WD: subtitledFrame
+    deactivate SD
+    WD -> WD: applyWatermark(subtitledFrame)
+    WD --> Player: finalFrame
+    deactivate WD
+    Player -> Renderer: render(finalFrame)
+end
 @enduml

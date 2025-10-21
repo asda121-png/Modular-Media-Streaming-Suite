@@ -4,73 +4,44 @@ Refactored media player using structural design patterns
 
 # Modular Media Suite
 
-This repository demonstrates the application of structural design patterns in refactoring a legacy media player into a modular, extensible media suite. The implementation showcases five structural patterns: Bridge, Composite, Decorator, Proxy, and Facade.
+This project shows how different structural design patterns can be used to improve a basic media player and turn it into a modular and easy-to-extend media suite. It uses five structural patterns: Bridge, Composite, Decorator, Proxy, and Adapter.
 
-Structural Patterns Demonstrated:
-- **Bridge Pattern**: Separates rendering abstraction from implementation
-- **Composite Pattern**: Manages media playlists and individual items uniformly
-- **Decorator Pattern**: Adds features like watermarking dynamically
-- **Proxy Pattern**: Provides caching for remote media streams
-- **Facade Pattern**: Simplifies media playback orchestration
+Structural Patterns Used:
+- **Bridge Pattern**: Separates the “what to do” (abstraction) from “how it is done” (implementation)
+- **Composite Pattern**: Lets playlists and single media items be treated the same way
+- **Decorator Pattern**: Adds extra features (like watermarking) without changing the original class
+- **Proxy Pattern**: Improves performance by caching remote media
+- **Adapter Pattern**: Allows different or old media sources to work with one common interface
 
-Features:
-- Flexible rendering system with separate abstraction and implementation (Bridge)
-- Hierarchical playlist management (Composite)
-- Dynamic feature plugins like watermarking (Decorator)
-- Transparent remote media caching (Proxy)
-- Simplified media playback interface (Facade)
+Main Features:
+- Flexible rendering system with separated logic (Bridge)
+- Playlist structure that can include other playlists or media files (Composite)
+- Add-on features such as watermarking at runtime (Decorator)
+- Automatic caching for remote media (Proxy)
+- One unified way to use different media sources (Adapter)
 
-Quick start
 
-1. From the project root, run the demo script (no install required):
+How to Run the Project
 
-```powershell
-cd "d:\2025-2026 1st Semester\Integration 2\Laboratory 2 Structural Design Pattern\modular_media_suite"
-python src/demo/play_demo.py
+This project uses Apache Maven to manage dependencies and build the source code.
+
+### Prerequisites
+- Java Development Kit (JDK) 11 or higher
+- Apache Maven
+
+### Running the Demo
+1. Open a terminal or command prompt.
+2. Navigate to the root directory of the `modular_media_suite` project (e.g., `d:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite`).
+3. Compile the project and run the main demo class:
+
+```sh
+mvn compile exec:java -Dexec.mainClass="demo.PlayDemo"
 ```
 
-2. (Optional) Install in editable mode so the package is importable system-wide:
+### Running Tests
+To run the unit tests, execute the following command from the project's root directory:
 
-```powershell
-pip install -e .
-python src/demo/play_demo.py
+```sh
+mvn test
 ```
 
-Run tests
-
-Unit tests use Python's unittest. From the project root:
-
-```powershell
-python -m unittest discover -v
-```
-
-Project layout
-- `src/modular_media/` - core package
-- `src/demo/` - demo scripts
-- `docs/` - architecture docs and UML/sequence diagrams
-- `tests/` - unit tests
-
-Notes
-- This is a demo project: media playback, rendering and caching are simulated using print statements. The code demonstrates design patterns and orchestration, not a production media pipeline.
-
-Grading checklist
-- Core code: All five structural patterns implemented (see `src/modular_media`):
-  - Bridge (MediaRenderer/RenderImplementation)
-  - Composite (Playlist/Media)
-  - Decorator (WatermarkDecorator)
-  - Proxy (RemoteCacheProxy)
-  - Facade (MediaPlayer)
-- Demo: `src/demo/play_demo.py` demonstrates:
-  - Bridge pattern with different rendering implementations
-  - Playlist composition
-  - Dynamic watermark decoration
-  - Cached remote playback
-- Tests: `tests/` contains unit tests. Run with `python -m unittest discover -v`
-- Docs: `docs/` contains updated UML diagrams and design rationale focusing on structural patterns
-
-Continuous Integration
-- A basic GitHub Actions workflow is included at `.github/workflows/python-tests.yml` that installs the package and runs tests on push/PR.
-
-If you want, I can also prepare a short video script and a recommended commit history (message suggestions) for submission.
-
-1940d72 (Initial commit - added all project files)

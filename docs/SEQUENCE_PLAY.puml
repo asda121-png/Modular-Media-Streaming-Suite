@@ -1,17 +1,42 @@
 @startuml
-actor User
-participant "Player" as Player
-participant "Playlist" as Playlist
-participant "MediaFile" as MediaFile
-participant "Source" as Source
-participant "Renderer" as Renderer
+actor "PlayDemo" as Demo
 
-User -> Player: play(playlist)
-Player -> Playlist: frames()
-Playlist -> MediaFile: frames()
-MediaFile -> Source: frames()
-Source --> Player: MediaFrame
-Player -> Renderer: render(frame)
-Renderer --> Player: ack
-... loop for each frame
+participant "player: MediaPlayer" as Player
+participant "decoratedMedia: SubtitleDecorator" as SubtitleDecorator
+participant "watermarkedMedia: WatermarkDecorator" as WatermarkDecorator
+participant "media: LocalFileSource" as Media
+participant "implementation: SoftwareImplementation" as Renderer
+
+Demo -> Player: render(decoratedMedia)
+activate Player
+
+Player -> Renderer: render(decoratedMedia)
+activate Renderer
+
+Renderer -> SubtitleDecorator: play()
+activate SubtitleDecorator
+
+SubtitleDecorator -> WatermarkDecorator: play()
+activate WatermarkDecorator
+
+WatermarkDecorator -> Media: play()
+activate Media
+Media --> WatermarkDecorator: mediaData
+deactivate Media
+
+WatermarkDecorator -> WatermarkDecorator: addWatermark()
+WatermarkDecorator --> SubtitleDecorator: watermarkedMediaData
+deactivate WatermarkDecorator
+
+SubtitleDecorator -> SubtitleDecorator: addSubtitles()
+SubtitleDecorator --> Renderer: finalMediaData
+deactivate SubtitleDecorator
+
+Renderer -> Renderer: renderFrame(finalMediaData)
+Renderer --> Player
+deactivate Renderer
+
+Player --> Demo
+deactivate Player
+
 @enduml

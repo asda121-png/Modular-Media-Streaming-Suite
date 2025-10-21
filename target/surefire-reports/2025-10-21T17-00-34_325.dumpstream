@@ -1,0 +1,4 @@
+# Created at 2025-10-21T17:00:41.468
+Boot Manifest-JAR contains absolute paths in classpath 'd:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+
