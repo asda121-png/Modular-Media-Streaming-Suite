@@ -24,7 +24,7 @@ Main Features:
 The main `PlayDemo` class provides a live, interactive demonstration that walks you through the key features and design patterns:
 
 1.  **Assembling a Playlist:** Shows the **Composite** pattern by building a playlist with both local files and other playlists.
-2.  **Toggling Features:** Interactively enable/disable features like watermarks, subtitles, and an audio equalizer, demonstrating the **Decorator** and **Facade** patterns.
+2.  **Toggling Features:** Interactively enable/disable features like watermarks, subtitles, and an audio equalizer, demonstrating the **Decorator** pattern.
 3.  **Switching Renderers:** Shows the **Bridge** pattern by switching from a software to a hardware renderer at runtime.
 4.  **Caching Remote Media:** Demonstrates the **Proxy** pattern by playing a remote stream twice, showing a cache miss followed by a cache hit.
 
