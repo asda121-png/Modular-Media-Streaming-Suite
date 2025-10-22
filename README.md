@@ -42,10 +42,10 @@ This project uses Apache Maven to manage dependencies and build the source code.
 First, clone the repository and navigate into the project directory:
 ```sh
 # 1. Download the project from GitHub
-git clone https://github.com/asda121-png/modular_media_suite-.git
+git clone https://github.com/asda121-png/Modular-Media-Streaming-Suite.git
 
 # 2. Move into the newly created project folder
-cd modular_media_suite-
+cd Modular-Media-Streaming-Suite
 ```
 
 Then, compile and run the interactive demo:
