@@ -1,5 +1,4 @@
- HEAD
-# modular-media-suite
+ # modular-media-suite
 Refactored media player using structural design patterns
 
 # Modular Media Suite
@@ -20,6 +19,15 @@ Main Features:
 - Automatic caching for remote media (Proxy)
 - One unified way to use different media sources (Adapter)
 
+## What the Demo Shows
+
+The main `PlayDemo` class provides a live, interactive demonstration that walks you through the key features and design patterns:
+
+1.  **Assembling a Playlist:** Shows the **Composite** pattern by building a playlist with both local files and other playlists.
+2.  **Toggling Features:** Interactively enable/disable features like watermarks, subtitles, and an audio equalizer, demonstrating the **Decorator** and **Facade** patterns.
+3.  **Switching Renderers:** Shows the **Bridge** pattern by switching from a software to a hardware renderer at runtime.
+4.  **Caching Remote Media:** Demonstrates the **Proxy** pattern by playing a remote stream twice, showing a cache miss followed by a cache hit.
+
 
 How to Run the Project
 
@@ -30,10 +38,17 @@ This project uses Apache Maven to manage dependencies and build the source code.
 - Apache Maven
 
 ### Running the Demo
-1. Open a terminal or command prompt.
-2. Navigate to the root directory of the `modular_media_suite` project (e.g., `d:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite`).
-3. Compile the project and run the main demo class:
 
+First, clone the repository and navigate into the project directory:
+```sh
+# 1. Download the project from GitHub
+git clone https://github.com/asda121-png/modular_media_suite-.git
+
+# 2. Move into the newly created project folder
+cd modular_media_suite-
+```
+
+Then, compile and run the interactive demo:
 ```sh
 mvn compile exec:java -Dexec.mainClass="demo.PlayDemo"
 ```
@@ -44,4 +59,3 @@ To run the unit tests, execute the following command from the project's root dir
 ```sh
 mvn test
 ```
-

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestPlaylist" time="0.057" tests="2" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestPlaylist" time="0.062" tests="2" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="22"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="Cp1252"/>
-    <property name="java.class.path" value="d:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite\target\test-classes;d:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite\target\classes;C:\Users\elbert john\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.8.2\junit-jupiter-api-5.8.2.jar;C:\Users\elbert john\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\elbert john\.m2\repository\org\junit\platform\junit-platform-commons\1.8.2\junit-platform-commons-1.8.2.jar;C:\Users\elbert john\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;"/>
+    <property name="java.class.path" value="D:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite\target\test-classes;D:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite\target\classes;C:\Users\elbert john\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.8.2\junit-jupiter-api-5.8.2.jar;C:\Users\elbert john\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\elbert john\.m2\repository\org\junit\platform\junit-platform-commons\1.8.2\junit-platform-commons-1.8.2.jar;C:\Users\elbert john\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;"/>
     <property name="java.vm.vendor" value="Oracle Corporation"/>
     <property name="sun.arch.data.model" value="64"/>
     <property name="user.variant" value=""/>
@@ -15,9 +15,9 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="PH"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-22\bin"/>
-    <property name="sun.java.command" value="C:\Users\elbert john\AppData\Local\Temp\surefire14785717222879671081\surefirebooter5692336428208089228.jar C:\Users\elbert john\AppData\Local\Temp\surefire14785717222879671081 2025-10-21T19-33-36_274-jvmRun1 surefire10050247280747442837tmp surefire_013155918520862451310tmp"/>
+    <property name="sun.java.command" value="C:\Users\elbert john\AppData\Local\Temp\surefire5060160577181526152\surefirebooter8436801451404807990.jar C:\Users\elbert john\AppData\Local\Temp\surefire5060160577181526152 2025-10-21T19-52-51_977-jvmRun1 surefire9832907257751241326tmp surefire_017694851712772743292tmp"/>
     <property name="jdk.debug" value="release"/>
-    <property name="surefire.test.class.path" value="d:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite\target\test-classes;d:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite\target\classes;C:\Users\elbert john\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.8.2\junit-jupiter-api-5.8.2.jar;C:\Users\elbert john\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\elbert john\.m2\repository\org\junit\platform\junit-platform-commons\1.8.2\junit-platform-commons-1.8.2.jar;C:\Users\elbert john\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;"/>
+    <property name="surefire.test.class.path" value="D:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite\target\test-classes;D:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite\target\classes;C:\Users\elbert john\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.8.2\junit-jupiter-api-5.8.2.jar;C:\Users\elbert john\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\elbert john\.m2\repository\org\junit\platform\junit-platform-commons\1.8.2\junit-platform-commons-1.8.2.jar;C:\Users\elbert john\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\elbert john"/>
     <property name="user.language" value="en"/>
@@ -25,12 +25,12 @@
     <property name="java.version.date" value="2024-07-16"/>
     <property name="java.home" value="C:\Program Files\Java\jdk-22"/>
     <property name="file.separator" value="\"/>
-    <property name="basedir" value="d:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite"/>
+    <property name="basedir" value="D:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite"/>
     <property name="java.vm.compressedOopsMode" value="32-bit"/>
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\elbert john\AppData\Local\Temp\surefire14785717222879671081\surefirebooter5692336428208089228.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\elbert john\AppData\Local\Temp\surefire5060160577181526152\surefirebooter8436801451404807990.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="22.0.2+9-70"/>
@@ -45,12 +45,12 @@
     <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
     <property name="java.io.tmpdir" value="C:\Users\ELBERT~1\AppData\Local\Temp\"/>
     <property name="java.version" value="22.0.2"/>
-    <property name="user.dir" value="d:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite"/>
+    <property name="user.dir" value="D:\2025-2026 1st Semester\Integration 2\Laboratory 2 JAVA\modular_media_suite"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Java\jdk-22\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Users\elbert john\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files\Java\jdk-21\bin;C:\Program Files\Maven\apache-maven-3.9.9\bin;C:\Program Files\SPRING\spring-3.5.0\bin;C:\Program Files\PHP;C:\Program Files\Git\cmd;C:\Users\elbert john\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\elbert john\AppData\Local\Programs\Python\Python313\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\elbert john\AppData\Local\Microsoft\WindowsApps;C:\Users\elbert john\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\elbert john\AppData\Local\GitHubDesktop\bin;."/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-22\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files\Java\jdk-21\bin;C:\Program Files\Maven\apache-maven-3.9.9\bin;C:\Program Files\SPRING\spring-3.5.0\bin;C:\Program Files\PHP;C:\Program Files\Git\cmd;C:\Users\elbert john\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\elbert john\AppData\Local\Programs\Python\Python313\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\elbert john\AppData\Local\Microsoft\WindowsApps;C:\Users\elbert john\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\elbert john\AppData\Local\GitHubDesktop\bin;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
     <property name="stderr.encoding" value="Cp1252"/>
     <property name="java.vendor" value="Oracle Corporation"/>
@@ -58,6 +58,6 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="66.0"/>
   </properties>
-  <testcase name="testAddAndIterate" classname="TestPlaylist" time="0.029"/>
-  <testcase name="testPlayOutputs" classname="TestPlaylist" time="0.006"/>
+  <testcase name="testAddAndIterate" classname="TestPlaylist" time="0.032"/>
+  <testcase name="testPlayOutputs" classname="TestPlaylist" time="0.015"/>
 </testsuite>
