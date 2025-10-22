@@ -56,7 +56,7 @@ public class PlayDemo {
         player.setImplementation(softwareImpl); // Start with software rendering
         System.out.println("\nPlayer created. Initial renderer: SoftwareImplementation.");
 
-        // --- Step 2: Toggling a decorator (Decorator & Facade Pattern) ---
+        // --- Step 2: Toggling a decorator (Decorator Pattern) ---
         System.out.println("\n[2] Toggling a feature using the Decorator");
         System.out.print("Enable watermark? (ON/OFF): ");
         if (scanner.nextLine().trim().equalsIgnoreCase("ON")) {
